@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\THE_GIT\\VerkkopelitProjekti\\VerkkopelitProjekti\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D358590-6441-D40E-420E-B053DAB0ABED}|Assembly-CSharp.csproj|c:\\the_git\\verkkopelitprojekti\\verkkopelitprojekti\\assets\\scripts\\playershooting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D358590-6441-D40E-420E-B053DAB0ABED}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playershooting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D358590-6441-D40E-420E-B053DAB0ABED}|Assembly-CSharp.csproj|c:\\the_git\\verkkopelitprojekti\\verkkopelitprojekti\\assets\\scripts\\playerspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D358590-6441-D40E-420E-B053DAB0ABED}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playerspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D358590-6441-D40E-420E-B053DAB0ABED}|Assembly-CSharp.csproj|C:\\THE_GIT\\VerkkopelitProjekti\\VerkkopelitProjekti\\assets\\scripts\\playerlook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D358590-6441-D40E-420E-B053DAB0ABED}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playerlook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D358590-6441-D40E-420E-B053DAB0ABED}|Assembly-CSharp.csproj|C:\\THE_GIT\\VerkkopelitProjekti\\VerkkopelitProjekti\\assets\\scripts\\playercameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D358590-6441-D40E-420E-B053DAB0ABED}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D358590-6441-D40E-420E-B053DAB0ABED}|Assembly-CSharp.csproj|C:\\THE_GIT\\VerkkopelitProjekti\\VerkkopelitProjekti\\assets\\scripts\\networkui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D358590-6441-D40E-420E-B053DAB0ABED}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\networkui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D358590-6441-D40E-420E-B053DAB0ABED}|Assembly-CSharp.csproj|C:\\THE_GIT\\VerkkopelitProjekti\\VerkkopelitProjekti\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D358590-6441-D40E-420E-B053DAB0ABED}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerShooting.cs",
+              "DocumentMoniker": "C:\\THE_GIT\\VerkkopelitProjekti\\VerkkopelitProjekti\\Assets\\Scripts\\PlayerShooting.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerShooting.cs",
+              "ToolTip": "C:\\THE_GIT\\VerkkopelitProjekti\\VerkkopelitProjekti\\Assets\\Scripts\\PlayerShooting.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerShooting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T16:57:59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerSpawner.cs",
+              "DocumentMoniker": "C:\\THE_GIT\\VerkkopelitProjekti\\VerkkopelitProjekti\\Assets\\Scripts\\PlayerSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerSpawner.cs",
+              "ToolTip": "C:\\THE_GIT\\VerkkopelitProjekti\\VerkkopelitProjekti\\Assets\\Scripts\\PlayerSpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerSpawner.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T16:51:33.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerLook.cs",
+              "DocumentMoniker": "C:\\THE_GIT\\VerkkopelitProjekti\\VerkkopelitProjekti\\Assets\\Scripts\\PlayerLook.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerLook.cs",
+              "ToolTip": "C:\\THE_GIT\\VerkkopelitProjekti\\VerkkopelitProjekti\\Assets\\Scripts\\PlayerLook.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerLook.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAYwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T16:41:34.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayerCameraController.cs",
+              "DocumentMoniker": "C:\\THE_GIT\\VerkkopelitProjekti\\VerkkopelitProjekti\\Assets\\Scripts\\PlayerCameraController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerCameraController.cs",
+              "ToolTip": "C:\\THE_GIT\\VerkkopelitProjekti\\VerkkopelitProjekti\\Assets\\Scripts\\PlayerCameraController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerCameraController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T16:36:03.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NetworkUI.cs",
+              "DocumentMoniker": "C:\\THE_GIT\\VerkkopelitProjekti\\VerkkopelitProjekti\\Assets\\Scripts\\NetworkUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NetworkUI.cs",
+              "ToolTip": "C:\\THE_GIT\\VerkkopelitProjekti\\VerkkopelitProjekti\\Assets\\Scripts\\NetworkUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NetworkUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T16:17:03.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "C:\\THE_GIT\\VerkkopelitProjekti\\VerkkopelitProjekti\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
+              "ToolTip": "C:\\THE_GIT\\VerkkopelitProjekti\\VerkkopelitProjekti\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T16:15:09.972Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
