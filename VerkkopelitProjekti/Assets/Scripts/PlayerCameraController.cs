@@ -6,6 +6,7 @@ public class PlayerCameraController : NetworkBehaviour
     private Camera playerCamera;
     private AudioListener audioListener;
 
+    // haetaan kamera ja poistetaan aluksi käytöstä
     void Awake()
     {
         playerCamera = GetComponentInChildren<Camera>();
@@ -15,6 +16,7 @@ public class PlayerCameraController : NetworkBehaviour
         audioListener.enabled = false;
     }
 
+    // aktivoidaan kamera omalle pelaajalle
     public override void OnNetworkSpawn()
     {
         if (IsOwner)

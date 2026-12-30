@@ -5,14 +5,17 @@ using Unity.Netcode;
 [RequireComponent(typeof(CapsuleCollider))]
 public class PlayerMovement : NetworkBehaviour
 {
+    // liikkumisnopeus
     [Header("Movement")]
     public float moveSpeed = 5f;
 
+    // hyppyvoima ja törmäys maan kanssa
     [Header("Jump")]
     public float jumpForce = 7f;
     public float groundCheckDistance = 0.15f;
     public LayerMask groundLayer = ~0;
 
+    // pelaajan tiedot ja fysiikka
     private PlayerHealth playerHealth;
     private Rigidbody rb;
     private CapsuleCollider capsule;
@@ -85,21 +88,21 @@ public class PlayerMovement : NetworkBehaviour
         movement.y = 0f;
         movement = Vector3.ClampMagnitude(movement, 1f);
 
-        // Säilytetään pystysuuntainen nopeus
-#if UNITY_6000_0_OR_NEWER
-        Vector3 velocity = rb.linearVelocity;
-#else
-        Vector3 velocity = rb.velocity;
-#endif
+        // Säilytetään pystysuuntainen nopeus, Copilotilla luotu koodi
+        #if UNITY_6000_0_OR_NEWER
+            Vector3 velocity = rb.linearVelocity;
+        #else
+            Vector3 velocity = rb.velocity;
+        #endif
 
         velocity.x = movement.x * moveSpeed;
         velocity.z = movement.z * moveSpeed;
 
-#if UNITY_6000_0_OR_NEWER
-        rb.linearVelocity = velocity;
-#else
-        rb.velocity = velocity;
-#endif
+        #if UNITY_6000_0_OR_NEWER
+            rb.linearVelocity = velocity;
+        #else
+            rb.velocity = velocity;
+        #endif
 
         // Hyppy vain maassa
         if (jumpRequested && IsGrounded())
@@ -113,6 +116,7 @@ public class PlayerMovement : NetworkBehaviour
         jumpRequested = false;
     }
 
+    
     bool IsGrounded()
     {
         Bounds bounds = capsule.bounds;

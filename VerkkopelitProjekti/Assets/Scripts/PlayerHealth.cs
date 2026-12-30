@@ -3,38 +3,49 @@ using Unity.Netcode;
 
 public class PlayerHealth : NetworkBehaviour
 {
+    // pelaajan el‰m‰t
     public int maxHealth = 100;
 
+    // pelaajan nykyinen el‰m‰ ja synkronointi
     public NetworkVariable<int> currentHealth =
         new NetworkVariable<int>(100);
 
+    // kertoo onko peli p‰‰ttynyt
     public NetworkVariable<bool> gameOver =
         new NetworkVariable<bool>(false);
 
+    // kertoo pelin voittajan
     private NetworkVariable<bool> isWinner =
         new NetworkVariable<bool>(false);
 
+
+    // k‰sitell‰‰n pelaajan vanhinko
     public void TakeDamage(int damage)
     {
+        // palvelimelle m‰‰r‰‰misoikeus
         if (!IsServer) return;
         if (currentHealth.Value <= 0) return;
         if (gameOver.Value) return;
 
+        // v‰hent‰‰ HP:ta, estet‰‰n HP:n meno alle nollan
         currentHealth.Value -= damage;
         currentHealth.Value = Mathf.Max(currentHealth.Value, 0);
 
         Debug.Log($"{gameObject.name} HP: {currentHealth.Value}");
 
+        // pelaajan kuolema, kun HP on 0
         if (currentHealth.Value <= 0)
         {
             Die();
         }
     }
 
+    // tarkistetaan j‰ljell‰ olevat pelaajat
     void Die()
     {
         Debug.Log($"{gameObject.name} died!");
 
+        // haetaan kaikki pelaajat
         PlayerHealth[] players = FindObjectsByType<PlayerHealth>(
             FindObjectsSortMode.None
         );
@@ -42,6 +53,7 @@ public class PlayerHealth : NetworkBehaviour
         int aliveCount = 0;
         PlayerHealth lastAlive = null;
 
+        // lasketaan peliss‰ j‰ljlell‰ olevat pelaajat
         foreach (PlayerHealth player in players)
         {
             if (!player.IsSpawned) continue;
@@ -53,12 +65,14 @@ public class PlayerHealth : NetworkBehaviour
             }
         }
 
+        // peli p‰‰ttyy, kun j‰ljell‰ on vain yksi pelaaja
         if (aliveCount == 1 && lastAlive != null)
         {
             foreach (PlayerHealth player in players)
             {
                 if (!player.IsSpawned) continue;
 
+                // p‰ivitet‰‰n tila ja kierroksen voittaja
                 player.gameOver.Value = true;
                 player.isWinner.Value = player == lastAlive;
             }
@@ -67,6 +81,7 @@ public class PlayerHealth : NetworkBehaviour
         }
     }
 
+    // h‰viˆ tai voitto ilmoitus pelaajalle
     void OnGUI()
     {
         if (!IsOwner || !IsSpawned) return;

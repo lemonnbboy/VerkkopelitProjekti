@@ -3,26 +3,32 @@ using Unity.Netcode;
 
 public class PlayerShooting : NetworkBehaviour
 {
+    //ampumisen kantama ja ammmuksen tekemä vahinko
     public float shootingRange = 100f;
     public int damage = 25;
 
     private Camera playerCamera;
     private PlayerHealth playerHealth;
 
+
+    // haetaan pelaaja ja pelaajan kamera
     void Start()
     {
         playerCamera = GetComponentInChildren<Camera>();
         playerHealth = GetComponent<PlayerHealth>();
     }
 
+    // tarkistetaan ampuminen
     void Update()
     {
+        // ohjaa vain omaa ampumista 
         if (!IsOwner || playerCamera == null) return;
 
         // Kuollut pelaaja ei voi ampua
         if (playerHealth == null ||
-     playerHealth.currentHealth.Value <= 0 ||
-     playerHealth.gameOver.Value)
+            playerHealth.currentHealth.Value <= 0 ||
+            playerHealth.gameOver.Value)
+
             return;
 
         if (Input.GetMouseButtonDown(0))

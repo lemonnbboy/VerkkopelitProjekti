@@ -3,6 +3,7 @@ using Unity.Netcode;
 
 public class PlayerSpawner : MonoBehaviour
 {
+    // pelaajien aloituspaikat
     public Transform spawnPoint1;
     public Transform spawnPoint2;
 
@@ -19,6 +20,7 @@ public class PlayerSpawner : MonoBehaviour
         }
     }
 
+    // sijoitetaan pelaaja oikeaan aloituspaikkaan
     private void OnClientConnected(ulong clientId)
     {
         if (!NetworkManager.Singleton.IsServer) return;
@@ -35,6 +37,7 @@ public class PlayerSpawner : MonoBehaviour
         player.transform.rotation = spawnPoint.rotation;
     }
 
+    // "new game" nappula Hostille
     private void OnGUI()
     {
         if (NetworkManager.Singleton == null ||
@@ -45,6 +48,7 @@ public class PlayerSpawner : MonoBehaviour
             FindObjectsSortMode.None
         );
 
+        // painike on aktiivinen vain kun peli on p‰‰ttynyt
         bool roundOver = false;
 
         foreach (PlayerHealth player in players)
@@ -66,6 +70,7 @@ public class PlayerSpawner : MonoBehaviour
         }
     }
 
+    // uuden pelin aloittaminen 
     private void StartNewRound(PlayerHealth[] players)
     {
         if (!NetworkManager.Singleton.IsServer) return;
@@ -74,6 +79,7 @@ public class PlayerSpawner : MonoBehaviour
         {
             if (!player.IsSpawned) continue;
 
+            // valitaan aloituspaikat
             Transform spawnPoint =
                 player.OwnerClientId == NetworkManager.ServerClientId
                 ? spawnPoint1

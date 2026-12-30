@@ -3,16 +3,19 @@ using Unity.Netcode;
 
 public class PlayerLook : NetworkBehaviour
 {
+    // hiiren herkkyys
     public float mouseSensitivity = 2f;
 
     private Camera playerCamera;
     private float xRotation = 0f;
 
+    // haetaan pelaajan kamera
     void Start()
     {
         playerCamera = GetComponentInChildren<Camera>();
     }
 
+    // k‰sitell‰‰n hiirell‰ katsominen
     void Update()
     {
         if (!IsOwner || playerCamera == null) return;
@@ -36,6 +39,7 @@ public class PlayerLook : NetworkBehaviour
             }
         }
 
+        // luetaan hiiren herkkyys 
         float mouseX = Input.GetAxis("Mouse X") * mouseSensitivity;
         float mouseY = Input.GetAxis("Mouse Y") * mouseSensitivity;
 
@@ -48,6 +52,8 @@ public class PlayerLook : NetworkBehaviour
         transform.Rotate(Vector3.up * mouseX);
     }
 
+    
+    // lukitaan hiiri pelin ajaksi
     public override void OnNetworkSpawn()
     {
         if (!IsOwner) return;
@@ -56,6 +62,7 @@ public class PlayerLook : NetworkBehaviour
         Cursor.visible = false;
     }
 
+    // vapautetaan hiiri pelaajan poistuessa pelist‰
     public override void OnNetworkDespawn()
     {
         if (!IsOwner) return;
